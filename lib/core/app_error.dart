@@ -1,0 +1,1 @@
+// AppError sealed class
